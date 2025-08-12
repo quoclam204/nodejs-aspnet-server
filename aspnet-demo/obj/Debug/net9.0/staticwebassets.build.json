@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "9eo3ivv2XqPZhS+wgidPfAi2mobB31DGdpzeJz+Q5k4=",
+  "Source": "aspnet-demo",
+  "BasePath": "_content/aspnet-demo",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

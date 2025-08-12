@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>To-Do Demo – Node/ASP.NET</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app" role="application" aria-label="To-Do List">
+    <div class="topbar">
+      <div class="logo"><span>🗒️</span><b>To-Do Demo</b></div>
+      <span class="pill" id="env">Chưa kết nối</span>
+      <div class="spacer"></div>
+      <div class="select" title="Chọn backend">
+        <select id="backend" aria-label="Chọn backend">
+          <option value="http://localhost:3001">Node.js (Express)</option>
+          <option value="http://localhost:3002">ASP.NET Core</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div class="inputbar" role="region" aria-label="Thêm công việc">
+        <div class="search">
+          <span>➕</span>
+          <input id="newTitle" type="text" placeholder="Việc cần làm…" autocomplete="off" aria-label="Tiêu đề công việc">
+        </div>
+        <button id="addBtn" class="btn btn-primary">Thêm</button>
+      </div>
+
+      <div class="meta">
+        <span>API base: <code id="base"></code></span>
+        <span class="spacer"></span>
+        <span><span class="kbd">Enter</span> để thêm</span>
+      </div>
+
+      <ul id="list" class="list" aria-live="polite" aria-busy="false"></ul>
+
+      <div id="state"></div>
+    </div>
+
+    <div class="foot">
+      <div class="brand">⚡ Demo 2 backend: Node & ASP.NET</div>
+      <div class="count" id="count">0 mục</div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
